@@ -1,12 +1,13 @@
 {
-  "n_vocab": 50257,
-  "n_ctx": 1024,
-  "n_embd": 1280,
-  "n_head": 20,
-  "n_layer": 36
+
+  "n_vocab": 50257, Number of vocabulary tokens.
+
+  "n_ctx": 1024, The length of each input.
+
+  "n_embd": 1280, The dimension of embeddings.
+
+  "n_head": 20, Number of heads in transformer.
+
+  "n_layer": 36, Number of transformer blocks.
+
 }
-:param n_vocab: Number of vocabulary tokens.
-    :param n_ctx: The length of each input.
-    :param n_embd: The dimension of embeddings.
-    :param n_head: Number of heads in transformer.
-    :param n_layer: Number of transformer blocks.

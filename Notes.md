@@ -1,0 +1,1 @@
+Changing top_k parameter for GPT-2_predict we get different network outputs. But the speed doesn't differ if top_k=1 is changed to top_k=20 for example.

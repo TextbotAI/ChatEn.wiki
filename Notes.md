@@ -2,6 +2,4 @@
 
 2. It is interesting that GPT-2 or BERT while generating text make the lookup among vocabulary, though first n tokens have biased semantics.
 
-3. Universal Sentence Encoding (USE) gives us one 512-dim vector to represent sentence distributive semantics. It is very good for RuSQuAD and could be used for chatbots.
-
-Links: https://tfhub.dev/google/universal-sentence-encoder-multilingual-qa/1
+3. Universal Sentence Encoding (USE) gives us one 512-dim vector to represent sentence distributive semantics. It is very good for RuSQuAD and could be used for chatbots. Links: https://tfhub.dev/google/universal-sentence-encoder-multilingual-qa/1   https://tfhub.dev/google/universal-sentence-encoder/2    https://colab.research.google.com/github/tensorflow/hub/blob/master/examples/colab/retrieval_with_tf_hub_universal_encoder_qa.ipynb#scrollTo=J0xTw2w3UViK
